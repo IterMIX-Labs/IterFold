@@ -8,9 +8,7 @@ This repository hosts the official technical report of IterFold-v0.8.
 
 ## Technical Report
 
-**IterFold-v0.8 Official Technical Report**
-
-[Download PDF](IterFold_v0.8_Technical_Report.pdf)
+[**IterFold-v0.8 Official Technical Report**](IterFold_v0.8_Technical_Report.pdf)
 
 The report presents the structural prediction performance of IterFold-v0.8, its applications in de novo antibody design, experimental validation of designed VHHs, and large-scale biomolecular assembly reconstruction for virtual cell modeling.
 
