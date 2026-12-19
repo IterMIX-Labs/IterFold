@@ -8,7 +8,7 @@ This repository hosts the official technical report of IterFold-v0.8.
 
 ## Technical Report
 
-[**IterFold-v0.8 Official Technical Report**](./IterFold_v0.8_Technical_Report.pdf)
+[**IterFold-v0.8 Official Technical Report**](./IterFold_v0.8_Technical_Report.pdf) · [**bioRxiv preprint**](https://doi.org/10.64898/2026.12.12.769985)
 
 The report presents the structural prediction performance of IterFold-v0.8, its applications in de novo antibody design, experimental validation of designed VHHs, and large-scale biomolecular assembly reconstruction for virtual cell modeling.
 
@@ -33,9 +33,25 @@ IterMIX Labs develops AI-driven technologies for biomolecular structure predicti
 
 ## Citation
 
-If you use or refer to this technical report, please cite:
+If you refer to this technical report in your work, please cite our bioRxiv preprint.
 
-> IterMIX Labs. *IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling*. 30 November 2026.
+> IterMIX Labs Team, Shihao Xu, and Xindong Chen. *IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling*. bioRxiv, 18 December 2026. <https://doi.org/10.64898/2026.12.12.769985>
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{itermix2026iterfold,
+  author  = {{IterMIX Labs Team} and Xu, Shihao and Chen, Xindong},
+  title   = {{IterFold-v0.8}: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.12.769985},
+  url     = {https://doi.org/10.64898/2026.12.12.769985}
+}
+```
+
+</details>
 
 ## Contact
 
